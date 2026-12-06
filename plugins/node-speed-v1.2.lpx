@@ -1,0 +1,10 @@
+#!name = 节点长按下载测速 V1.2
+#!desc = 长按具体节点运行快速5MB、标准20MB或稳定性5MB×3测速；辅助显示出口IP，不更改代理策略。
+#!author = ChatGPT
+#!system = iOS,iPadOS
+#!tag = 测速,工具
+#!type = normal
+[Script]
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/node-speedtest.js", "quick") with tag="下载测速 · 快速 5MB", img_url="speedometer.system", timeout=100
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/node-speedtest.js", "standard") with tag="下载测速 · 标准 20MB", img_url="speedometer.system", timeout=110
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/node-speedtest.js", "repeat") with tag="下载测速 · 稳定性 3次", img_url="speedometer.system", timeout=200

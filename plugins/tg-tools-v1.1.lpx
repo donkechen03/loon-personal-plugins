@@ -1,0 +1,14 @@
+#!name = Telegram 节点测试与快捷TG标签 V1.1
+#!desc = 长按节点：原有HTTPS/Cloudflare测速(MB/s) + 历史 + 快捷添加/移除TG标签（更新订阅生效）
+#!author = ChatGPT
+#!system = iOS,iPadOS
+#!tag = Telegram,测速,标签
+#!type = normal
+#!loon_version = 3.5.1(983)
+[Script]
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/tg-node-tool.js", "quick") with tag="TG测试 · 快速5MB", img_url="paperplane.system", timeout=110
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/tg-node-tool.js", "standard") with tag="TG测试 · 标准20MB", img_url="speedometer.system", timeout=130
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/tg-node-tool.js", "history") with tag="TG测试 · 查看节点记录", img_url="clock.arrow.circlepath.system", timeout=15
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/tg-tag-manager.js", "add") with tag="TG标签 · 添加当前节点", img_url="star.fill", timeout=15
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/tg-tag-manager.js", "remove") with tag="TG标签 · 移除当前节点", img_url="star.slash", timeout=15
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/tg-tag-manager.js", "status") with tag="TG标签 · 查看当前节点", img_url="info.circle", timeout=15

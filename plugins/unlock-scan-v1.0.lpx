@@ -1,0 +1,12 @@
+#!name = 节点流媒体与AI解锁初筛 V1.0
+#!desc = 长按具体节点：影音19项、AI7项、快速10项；检测可达性/受限状态，不虚报会员或实际影片解锁。
+#!author = ChatGPT
+#!system = iOS,iPadOS
+#!tag = 节点检测,流媒体,AI
+#!type = normal
+[Script]
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/streaming-diagnostic.js", "quick") with tag="解锁初筛 · 快速10项", img_url="checkmark.shield.system", timeout=90
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/streaming-diagnostic.js", "media") with tag="解锁初筛 · 影音19项", img_url="play.rectangle.system", timeout=120
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/streaming-diagnostic.js", "ai") with tag="解锁初筛 · AI 7项", img_url="sparkles", timeout=90
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/streaming-diagnostic.js", "all") with tag="解锁初筛 · 全部26项", img_url="globe", timeout=150
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/streaming-diagnostic.js", "history") with tag="解锁初筛 · 历史结果", img_url="clock.arrow.circlepath", timeout=15

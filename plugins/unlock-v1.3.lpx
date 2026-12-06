@@ -1,0 +1,4 @@
+#!name=节点解锁查询 V1.3
+#!desc=16项匿名专项与基础检测，保留原远程插件，独立增强菜单。
+[Script]
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/NodeUnlockDetection-V1.3.js") with tag="节点解锁查询 V1.3", img_url="play.circle.system", timeout=30

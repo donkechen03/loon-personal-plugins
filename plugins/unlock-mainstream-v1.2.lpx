@@ -1,0 +1,11 @@
+#!name = 主流流媒体与AI专项检测 V1.2
+#!desc = 11项主流平台；优先读取平台地区与代理限制信号，按证据标注，不能伪称完整解锁。
+#!author = ChatGPT
+#!system = iOS,iPadOS
+#!type = normal
+[Script]
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/mainstream-unlock-v1.2.js", "quick") with tag="精选专项 · 8项", img_url="checkmark.shield.system", timeout=160
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/mainstream-unlock-v1.2.js", "media") with tag="流媒体专项 · 7项", img_url="play.rectangle.system", timeout=160
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/mainstream-unlock-v1.2.js", "ai") with tag="AI专项 · 4项", img_url="sparkles", timeout=120
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/mainstream-unlock-v1.2.js", "all") with tag="全部主流 · 11项", img_url="globe", timeout=180
+generic then script("https://raw.githubusercontent.com/donkechen03/loon-personal-plugins/main/scripts/mainstream-unlock-v1.2.js", "history") with tag="查看最近结果", img_url="clock.arrow.circlepath", timeout=15
